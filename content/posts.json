@@ -331,6 +331,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv01-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-479cd9943cf2d5d220e19fd7242d8c05291612a8-1280x960-jpg"
+    },
+    "alt": "Jason Schwartzman, who voices Jesper",
+    "caption": "Jason Schwartzman, who voices Jesper.",
+    "credit": "Photo: Harald Krichel / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jason_Schwartzman-67790.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
     "_key": "k0035",
     "_type": "block",
     "style": "normal",
@@ -357,6 +375,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv02-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-4625e6e8d1b8279cc684e075005b00e105c346f2-1280x853-jpg"
+    },
+    "alt": "Kurt Russell, who plays Santa Claus",
+    "caption": "Kurt Russell, who plays Santa Claus.",
+    "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kurt_Russell_(28045693864).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
    },
    {
     "_key": "k0039",
@@ -387,6 +423,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv03-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-302e0694b0542d4b88944978f7fdbc376945d8ec-1280x853-jpg"
+    },
+    "alt": "Brian Cox, who voices Santa Claus",
+    "caption": "Brian Cox, who voices Santa Claus.",
+    "credit": "Photo: Xuthoria / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ICLR_2025_-_Brian_Cox_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
+   },
+   {
     "_key": "k0043",
     "_type": "block",
     "style": "normal",
@@ -415,6 +469,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv04-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-1021b9600ce759de9f4fd4f7a3c56233c4d5aefc-982x1600-jpg"
+    },
+    "alt": "Maggie Smith, who plays Aunt Ruth",
+    "caption": "Maggie Smith, who plays Aunt Ruth.",
+    "credit": "Public domain press photograph (1973)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dame_Maggie_Smith_1973_(front_side).jpg",
+    "license": "Public domain",
+    "imageType": "stock",
+    "dims": {
+     "width": 982,
+     "height": 1600
+    }
+   },
+   {
     "_key": "k0047",
     "_type": "block",
     "style": "normal",
@@ -441,6 +513,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv05-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-d55f69406889981cfdc3159fb450b5a8166e0645-1280x960-jpg"
+    },
+    "alt": "Forest Whitaker, who plays Jeronicus Jangle",
+    "caption": "Forest Whitaker, who plays Jeronicus Jangle.",
+    "credit": "Photo: angela n. from Washington, DC / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forest_Whitaker_(3537153593).jpg",
+    "license": "CC BY 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 960
+    }
    },
    {
     "_key": "k0051",
@@ -499,6 +589,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv06-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-33769285263be55bb06409af3dfdb3bbf2302fa3-1280x854-jpg"
+    },
+    "alt": "Lindsay Lohan, who plays Sierra Belmont",
+    "caption": "Lindsay Lohan, who plays Sierra Belmont.",
+    "credit": "Photo: Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lindsay_Lohan_(54463850402).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 854
+    }
+   },
+   {
     "_key": "k0059",
     "_type": "block",
     "style": "normal",
@@ -525,6 +633,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv07-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-3a806b8ba5e5586349e37091d73a850e6e52a44b-1280x853-jpg"
+    },
+    "alt": "Nina Dobrev, who plays Natalie Bauer",
+    "caption": "Nina Dobrev, who plays Natalie Bauer.",
+    "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nina_Dobrev_(7604970280).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
    },
    {
     "_key": "k0063",
@@ -555,6 +681,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv08-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-84aa491d74e79779a36f448e49467537696683ad-1280x851-jpg"
+    },
+    "alt": "Michael Urie (second from right), who plays Peter",
+    "caption": "Michael Urie (second from right), who plays Peter.",
+    "credit": "Photo: MingleMediaTVNetwork / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brandon_Routh,_David_Krumholtz,_Michael_Urie,_Sophia_Bush.jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 851
+    }
+   },
+   {
     "_key": "k0067",
     "_type": "block",
     "style": "normal",
@@ -583,6 +727,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv09-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-30fd95ec131146da02ac9e38c3819100fd807a01-1280x1920-jpg"
+    },
+    "alt": "Vanessa Hudgens, who plays Stacy and Lady Margaret",
+    "caption": "Vanessa Hudgens, who plays Stacy and Lady Margaret.",
+    "credit": "Photo: Toglenn / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vanessa_Hudgens_-_2019_by_Glenn_Francis.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1920
+    }
+   },
+   {
     "_key": "k0071",
     "_type": "block",
     "style": "normal",
@@ -609,6 +771,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv101-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-fb0836fe82e308c863fce221cd695fe7ad797603-1280x1897-jpg"
+    },
+    "alt": "Dustin Milligan, who plays Jack",
+    "caption": "Dustin Milligan, who plays Jack.",
+    "credit": "Photo: alimartell / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DustinMilliganCropped.jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1897
+    }
    },
    {
     "_key": "k0075",
@@ -667,6 +847,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv10-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-adb63c6c163a7c0c6bca6014af058bb3e2a4b6f6-1280x964-jpg"
+    },
+    "alt": "Hugh Grant, who plays the Prime Minister",
+    "caption": "Hugh Grant, who plays the Prime Minister.",
+    "credit": "Photo: ManoSolo13241324 / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hugh_Grant_2023.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 964
+    }
+   },
+   {
     "_key": "k0086",
     "_type": "block",
     "style": "normal",
@@ -713,6 +911,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv102-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-50e1e02719e8cbdde346adad394f39edced2cddb-1280x853-jpg"
+    },
+    "alt": "David Harbour, who plays Santa Claus",
+    "caption": "David Harbour, who plays Santa Claus.",
+    "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:David_Harbour_(30230360410).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
    },
    {
     "_key": "k0093",
@@ -775,6 +991,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv103-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-bbd872d78eec400cfdfcef8f88f24e48ccf07e96-1280x1920-jpg"
+    },
+    "alt": "Taron Egerton, who plays Ethan Kopek",
+    "caption": "Taron Egerton, who plays Ethan Kopek.",
+    "credit": "Photo: Fuzheado / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taron-egerton-gesf-2018-5667.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1920
+    }
    },
    {
     "_key": "k0099",
@@ -1420,6 +1654,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv01-fami",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-b0f4dc1710153378715d859556db51ce626bc0fb-1280x1772-jpg"
+    },
+    "alt": "Adam Sandler, who voices Leo",
+    "caption": "Adam Sandler, who voices Leo.",
+    "credit": "Photo: Elena Ternovaja / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adam_Sandler_at_Berlinale_2024.jpg",
+    "license": "CC BY-SA 3.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1772
+    }
+   },
+   {
     "_key": "k0152",
     "_type": "block",
     "style": "normal",
@@ -1448,6 +1700,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv101-fami",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-30fd95ec131146da02ac9e38c3819100fd807a01-1280x1920-jpg"
+    },
+    "alt": "Vanessa Hudgens, who voices Sunny Starscout",
+    "caption": "Vanessa Hudgens, who voices Sunny Starscout.",
+    "credit": "Photo: Toglenn / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vanessa_Hudgens_-_2019_by_Glenn_Francis.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1920
+    }
+   },
+   {
     "_key": "k0156",
     "_type": "block",
     "style": "normal",
@@ -1474,6 +1744,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv02-fami",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-07511a4cffb268787bc78c11d756dd57daeab498-1280x1924-jpg"
+    },
+    "alt": "Maya Rudolph, who voices the Nanny",
+    "caption": "Maya Rudolph, who voices the Nanny.",
+    "credit": "Photo: PhilipRomanoPhoto / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MayaRudolph-byPhilipRomano.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1924
+    }
    },
    {
     "_key": "k0160",
@@ -1560,6 +1848,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv03-fami",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-258b715d4385baf3ab746f51bbfb2317eabac249-1280x854-jpg"
+    },
+    "alt": "Karl Urban, who voices Jacob Holland",
+    "caption": "Karl Urban, who voices Jacob Holland.",
+    "credit": "Photo: Crosa from Nuernberg / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karl_Urban_(26512263814).jpg",
+    "license": "CC BY 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 854
+    }
+   },
+   {
     "_key": "k0172",
     "_type": "block",
     "style": "normal",
@@ -1586,6 +1892,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv102-fami",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-836c937e737540bc7f95f50be2cd9149f3b592bc-1280x960-jpg"
+    },
+    "alt": "Gromit himself — the original Aardman model, on display",
+    "caption": "Gromit himself — the original Aardman model, on display.",
+    "credit": "Photo: Humbledaisy / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gromit2024.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 960
+    }
    },
    {
     "_key": "k0176",
@@ -1644,6 +1968,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv04-fami",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-0c3d21410ae30933faa877dd4694c748d780df6c-1280x1919-jpg"
+    },
+    "alt": "Pedro Pascal, who plays Marcus Moreno",
+    "caption": "Pedro Pascal, who plays Marcus Moreno.",
+    "credit": "Photo: Gage Skidmore / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_Pascal_by_Gage_Skidmore.jpg",
+    "license": "CC BY-SA 3.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1919
+    }
+   },
+   {
     "_key": "k0184",
     "_type": "block",
     "style": "normal",
@@ -1700,6 +2042,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv05-fami",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-96116712e98f319d4b65861d364f5a8bd7acbfad-1280x853-jpg"
+    },
+    "alt": "Abbi Jacobson, who voices Katie Mitchell",
+    "caption": "Abbi Jacobson, who voices Katie Mitchell.",
+    "credit": "Photo: Internet Week New York / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abbi_Jacobson_and_Ilana_Glazer_at_Internet_Week_08.jpg",
+    "license": "CC BY 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
+   },
+   {
     "_key": "k0192",
     "_type": "block",
     "style": "normal",
@@ -1726,6 +2086,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv06-fami",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-8fb086cb4297d1e7c281f0dd048477c6d394825f-1280x853-jpg"
+    },
+    "alt": "Guillermo del Toro, the film's co-director",
+    "caption": "Guillermo del Toro, the film's co-director.",
+    "credit": "Photo: Kacy Bao / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guillermo_del_Toro_at_2025_Cannes_Photocall.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
    },
    {
     "_key": "k0196",
@@ -1756,6 +2134,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv07-fami",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-7d0067832306de002b9dd10f1128792f5a9ea7a9-1280x853-jpg"
+    },
+    "alt": "Millie Bobby Brown, who plays Enola Holmes",
+    "caption": "Millie Bobby Brown, who plays Enola Holmes.",
+    "credit": "Photo: Chris Roth 1 / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Millie_Bobby_Brown_C2E2_2017_6.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
+   },
+   {
     "_key": "k0200",
     "_type": "block",
     "style": "normal",
@@ -1784,6 +2180,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv08-fami",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-34bde86e1f2ef39ddd317a0687b9fe2550925e51-1280x1600-jpg"
+    },
+    "alt": "Jennifer Garner, who plays Jess Walker",
+    "caption": "Jennifer Garner, who plays Jess Walker.",
+    "credit": "Photo: US Department of Education / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jennifer_Garner_2013.jpg",
+    "license": "CC BY 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1600
+    }
+   },
+   {
     "_key": "k0204",
     "_type": "block",
     "style": "normal",
@@ -1810,6 +2224,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv09-fami",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-34bde86e1f2ef39ddd317a0687b9fe2550925e51-1280x1600-jpg"
+    },
+    "alt": "Jennifer Garner, who plays Allison Torres",
+    "caption": "Jennifer Garner, who plays Allison Torres.",
+    "credit": "Photo: US Department of Education / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jennifer_Garner_2013.jpg",
+    "license": "CC BY 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1600
+    }
    },
    {
     "_key": "k0208",
@@ -2491,6 +2923,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv01-disn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-96cbd43f9bab31dc4d99d520bdd78ef20b59c6ca-1280x2095-jpg"
+    },
+    "alt": "John Leech’s 1843 illustration for Dickens’s A Christmas Carol",
+    "caption": "John Leech’s 1843 illustration for Dickens’s A Christmas Carol.",
+    "credit": "John Leech — public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marley%27s_Ghost-John_Leech,_1843.jpg",
+    "license": "Public domain",
+    "imageType": "other",
+    "dims": {
+     "width": 1280,
+     "height": 2095
+    }
+   },
+   {
     "_key": "k0261",
     "_type": "block",
     "style": "normal",
@@ -2575,6 +3025,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv02-disn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-f34d5998a3a12505aa794cf2942db771cd8e1655-1280x1920-jpg"
+    },
+    "alt": "Josh Gad, who voices Olaf",
+    "caption": "Josh Gad, who voices Olaf.",
+    "credit": "Photo: Bea Phi / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Josh_Gad_at_LA_Book_Fest_2025_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1920
+    }
+   },
+   {
     "_key": "k0273",
     "_type": "block",
     "style": "normal",
@@ -2631,6 +3099,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv03-disn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-6c21e09f0570970b989b5e264c7e70768f7a6827-1920x1440-jpg"
+    },
+    "alt": "The Home Alone house at 671 Lincoln Avenue, Winnetka, Illinois",
+    "caption": "The McCallister house in Winnetka, Illinois.",
+    "credit": "Photo: Famartin / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-05-11_06_38_29_View_of_the_%22Home_Alone%22_house_at_671_Lincoln_Avenue_in_Winnetka,_Illinois.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1920,
+     "height": 1440
+    }
+   },
+   {
     "_key": "k0281",
     "_type": "block",
     "style": "normal",
@@ -2659,6 +3145,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv04-disn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-68eec1f1a4742d63d764de1a3680939a890efa7d-1280x853-jpg"
+    },
+    "alt": "Tim Allen, who plays Scott Calvin",
+    "caption": "Tim Allen, who plays Scott Calvin.",
+    "credit": "Photo: Alan Light / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tim_Allen_(2078372688).jpg",
+    "license": "CC BY 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
+   },
+   {
     "_key": "k0285",
     "_type": "block",
     "style": "normal",
@@ -2685,6 +3189,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv05-disn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-5219a28c371c59d38533fbce5d4ace903145e413-1096x1692-jpg"
+    },
+    "alt": "John Leech’s 1843 illustration for Dickens’s A Christmas Carol",
+    "caption": "John Leech’s 1843 illustration for Dickens’s A Christmas Carol.",
+    "credit": "John Leech (1843) — public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ghost_of_Christmas_Present_John_Leech_1843.jpg",
+    "license": "Public domain",
+    "imageType": "other",
+    "dims": {
+     "width": 1096,
+     "height": 1692
+    }
    },
    {
     "_key": "k0292",
@@ -2735,6 +3257,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv06-disn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-c808e444718bc9312ffa0fa117d4d814e0e504ee-1280x853-jpg"
+    },
+    "alt": "Anna Kendrick, who plays Noelle Kringle",
+    "caption": "Anna Kendrick, who plays Noelle Kringle.",
+    "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anna_Kendrick_(28485137645).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
+   },
+   {
     "_key": "k0296",
     "_type": "block",
     "style": "normal",
@@ -2761,6 +3301,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv07-disn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-aede6071a5004df1b2c86976e8e82287a630c1bd-1280x1920-jpg"
+    },
+    "alt": "Ludacris, who plays Eddie Garrick",
+    "caption": "Ludacris, who plays Eddie Garrick.",
+    "credit": "Peter Fitzpatrick — public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ludacris_at_NAS_Pax_River_2.jpg",
+    "license": "Public domain",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1920
+    }
    },
    {
     "_key": "k0300",
@@ -2819,6 +3377,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv08-disn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-29856bdf6127957de0abf8386aa645e374d974be-1280x853-jpg"
+    },
+    "alt": "Tim Burton, the film's creator and producer",
+    "caption": "Tim Burton, the film's creator and producer.",
+    "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tim_Burton_(7587107898).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
+   },
+   {
     "_key": "k0311",
     "_type": "block",
     "style": "normal",
@@ -2867,6 +3443,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv09-disn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-0f5bbff71b4764acb2a637be8323a83e4638e19d-1280x1978-jpg"
+    },
+    "alt": "John Leech’s 1843 illustration for Dickens’s A Christmas Carol",
+    "caption": "John Leech’s 1843 illustration for Dickens’s A Christmas Carol.",
+    "credit": "John Leech — public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Last_of_the_Spirits-John_Leech,_1843.jpg",
+    "license": "Public domain",
+    "imageType": "other",
+    "dims": {
+     "width": 1280,
+     "height": 1978
+    }
+   },
+   {
     "_key": "k0315",
     "_type": "block",
     "style": "normal",
@@ -2893,6 +3487,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv10-disn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-c24d6b811c58bc0308289fb2853a70949540bb96-1280x853-jpg"
+    },
+    "alt": "Chris Pratt, who plays Peter Quill",
+    "caption": "Chris Pratt, who plays Peter Quill.",
+    "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chris_Pratt_(28046372254).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
    },
    {
     "_key": "k0319",
@@ -3733,6 +4345,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv01-hall",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-b12ea8ba5e38d4b9c14af654afa5bfe1ff1e023d-1280x850-jpg"
+    },
+    "alt": "The Biltmore Estate in Asheville, where the film is set",
+    "caption": "The Biltmore Estate in Asheville, where the film is set.",
+    "credit": "Photo: Blake Lewis / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biltmore_Estate,_2012.jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 850
+    }
+   },
+   {
     "_key": "k0075",
     "_type": "block",
     "style": "normal",
@@ -3759,6 +4389,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv02-hall",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-a8478adf58c0daae22ccb94fd1c8f9b26f1456f1-1280x853-jpg"
+    },
+    "alt": "Candace Cameron Bure, who plays Dr Lauren Brunell",
+    "caption": "Candace Cameron Bure, who plays Dr Lauren Brunell.",
+    "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Candace_Cameron_Bure_(25873067017).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
    },
    {
     "_key": "k0079",
@@ -3789,6 +4437,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv101-hall",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-cdcb186cd5aee5a177a2338a643bc3593a790e9c-1280x853-jpg"
+    },
+    "alt": "Brandon Routh, who plays Zachary Stone",
+    "caption": "Brandon Routh, who plays Zachary Stone.",
+    "credit": "Photo: Kevin Payravi / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brandon_Routh_at_the_2024_Toronto_International_Film_Festival.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
+   },
+   {
     "_key": "k0083",
     "_type": "block",
     "style": "normal",
@@ -3817,6 +4483,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv102-hall",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-2f915f69c7672f46b8694fa113071b0af36889b0-1189x1784-jpg"
+    },
+    "alt": "Danica McKellar, who plays Allie Evans",
+    "caption": "Danica McKellar, who plays Allie Evans.",
+    "credit": "Photo: Fuzheado / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018-us-nationalbookfestival-danica-mckellar.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1189,
+     "height": 1784
+    }
+   },
+   {
     "_key": "k0087",
     "_type": "block",
     "style": "normal",
@@ -3843,6 +4527,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv103-hall",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-0f316ccee8dfdd8626e2e0238170c0431c7ede11-1280x1798-jpg"
+    },
+    "alt": "Dermot Mulroney, who plays Tom Langdon",
+    "caption": "Dermot Mulroney, who plays Tom Langdon.",
+    "credit": "Photo: GabboT / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dermot_Mulroney_at_the_premiere_of_August_--_Osage_County,_Toronto_Film_Festival_2013_(9737560380).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1798
+    }
    },
    {
     "_key": "k0091",
@@ -4425,6 +5127,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv01-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-affb30016d9df8e3bcc64813893616c7e45989fd-1280x1673-jpg"
+    },
+    "alt": "Chevy Chase, who plays Clark Griswold",
+    "caption": "Chevy Chase, who plays Clark Griswold.",
+    "credit": "Photo: David Shankbone / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chevy_Chase_at_the_2008_Tribeca_Film_Festival.JPG",
+    "license": "CC BY 3.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1673
+    }
+   },
+   {
     "_key": "k0146",
     "_type": "block",
     "style": "normal",
@@ -4451,6 +5171,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv02-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-f2dd81e15f04d96b8b1fe0a3884c287d6511ffb8-1920x1440-jpg"
+    },
+    "alt": "The fireplace and Christmas tree inside the A Christmas Story House museum in Cleveland, Ohio",
+    "caption": "Inside the A Christmas Story House in Cleveland.",
+    "credit": "Photo: HeatherMarieKosur / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fireplace_and_Christmas_Tree,_House_from_a_Christmas_Story,_Cleveland,_Ohio,_March_26,_2016.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1920,
+     "height": 1440
+    }
    },
    {
     "_key": "k0150",
@@ -4481,6 +5219,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv03-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-d1fab0075f741870963ec1e0302f9d40cb6ef711-1280x1098-jpg"
+    },
+    "alt": "Tom Hanks, who voices the Conductor",
+    "caption": "Tom Hanks, who voices the Conductor.",
+    "credit": "Photo: Frankie Fouganthin / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tom_Hanks_in_Stockholm_2022.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1098
+    }
+   },
+   {
     "_key": "k0154",
     "_type": "block",
     "style": "normal",
@@ -4507,6 +5263,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv04-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-f8023abe8dd85f7afa9c1d6f71c478ed93e06e8c-1280x847-jpg"
+    },
+    "alt": "Richard Attenborough, who plays Kris Kringle",
+    "caption": "Richard Attenborough, who plays Kris Kringle.",
+    "credit": "Photo: Bert Verhoeff for Anefo / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:V.l.n.r._regisseur_Richard_Attenborough,_scenarioschrijver_William_Goldman_en_pr,_Bestanddeelnr_928-0660.jpg",
+    "license": "CC0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 847
+    }
    },
    {
     "_key": "k0158",
@@ -4549,6 +5323,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv05-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-16bcf85711520f7eef7bddc718405ad63fb64415-1280x960-jpg"
+    },
+    "alt": "Kristen Stewart, who plays Abby Holland",
+    "caption": "Kristen Stewart, who plays Abby Holland.",
+    "credit": "Photo: Romain Brami / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kristen_Stewart_2011.jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 960
+    }
    },
    {
     "_key": "k0164",
@@ -4625,6 +5417,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv06-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-6b926f071113d4ff5fdf285ed32defd713e1fe58-1280x1920-jpg"
+    },
+    "alt": "Kate Winslet, who plays Iris Simpkins",
+    "caption": "Kate Winslet, who plays Iris Simpkins.",
+    "credit": "Photo: https://www.flickr.com/photos/drlovell/ / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kate_Winslet_in_2023_(1).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1920
+    }
    },
    {
     "_key": "k0175",
@@ -5151,6 +5961,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv07-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-327faf389ad5fa33a4d604abec61d09f8d71d206-1280x1920-jpg"
+    },
+    "alt": "Ben Stiller, who plays Mike Maxwell",
+    "caption": "Ben Stiller, who plays Mike Maxwell.",
+    "credit": "Photo: Bea Phi / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ben_Stiller,_director,_at_SXSW_2025_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1920
+    }
    },
    {
     "_key": "k0010",
@@ -5713,6 +6541,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv01-peac",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-26cff35c61253a7ed081af972b78795967ec03fc-1280x854-jpg"
+    },
+    "alt": "Jordan Peele, the film's writer-director",
+    "caption": "Jordan Peele, the film's writer-director.",
+    "credit": "Photo: Peabody Awards / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jordan_Peele_(14532261920).jpg",
+    "license": "CC BY 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 854
+    }
+   },
+   {
     "_key": "k0287",
     "_type": "block",
     "style": "normal",
@@ -5739,6 +6585,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv02-peac",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-dc82aec669e301a0793018be8d43393b705adb10-1280x1745-jpg"
+    },
+    "alt": "Jamie Lee Curtis, who plays Laurie Strode",
+    "caption": "Jamie Lee Curtis, who plays Laurie Strode.",
+    "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jamie_Lee_Curtis_(41851191720)_(cropped).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1745
+    }
    },
    {
     "_key": "k0291",
@@ -5769,6 +6633,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv03-peac",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-c4cbfb881c928fe6e22580ca7940c84050380c3e-1280x1920-jpg"
+    },
+    "alt": "Allison Williams, who plays Gemma",
+    "caption": "Allison Williams, who plays Gemma.",
+    "credit": "Photo: Bryan Berlin / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allison_Williams_DSM-05.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1920
+    }
+   },
+   {
     "_key": "k0295",
     "_type": "block",
     "style": "normal",
@@ -5797,6 +6679,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv04-peac",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-6650974a2fa7e810adeee416075a0046f19c8763-1280x884-jpg"
+    },
+    "alt": "Josh Hutcherson (right), who plays Mike Schmidt",
+    "caption": "Josh Hutcherson (right), who plays Mike Schmidt.",
+    "credit": "Photo: Liam Mendes / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vanessa_Hudgens,_Josh_Hutcherson_2012.jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 884
+    }
+   },
+   {
     "_key": "k0299",
     "_type": "block",
     "style": "normal",
@@ -5823,6 +6723,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv05-peac",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-6ffb701b37556c3ea7c67547e776bb8cb8dfb1e2-1280x853-jpg"
+    },
+    "alt": "Vince Vaughn, who plays the Blissfield Butcher",
+    "caption": "Vince Vaughn, who plays the Blissfield Butcher.",
+    "credit": "Photo: Gage Skidmore / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vince_Vaughn_%26_Greg_Lukianoff.jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
    },
    {
     "_key": "k0303",
@@ -7134,6 +8052,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv01-kids",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-479cd9943cf2d5d220e19fd7242d8c05291612a8-1280x960-jpg"
+    },
+    "alt": "Jason Schwartzman, who voices Jesper",
+    "caption": "Jason Schwartzman, who voices Jesper.",
+    "credit": "Photo: Harald Krichel / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jason_Schwartzman-67790.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
     "_key": "k0449",
     "_type": "block",
     "style": "normal",
@@ -7182,6 +8118,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv02-kids",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-68eec1f1a4742d63d764de1a3680939a890efa7d-1280x853-jpg"
+    },
+    "alt": "Tim Allen, who plays Scott Calvin",
+    "caption": "Tim Allen, who plays Scott Calvin.",
+    "credit": "Photo: Alan Light / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tim_Allen_(2078372688).jpg",
+    "license": "CC BY 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
    },
    {
     "_key": "k0451",
@@ -7260,6 +8214,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv03-kids",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-4625e6e8d1b8279cc684e075005b00e105c346f2-1280x853-jpg"
+    },
+    "alt": "Kurt Russell, who plays Santa Claus",
+    "caption": "Kurt Russell, who plays Santa Claus.",
+    "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kurt_Russell_(28045693864).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
    },
    {
     "_key": "k0467",
@@ -7921,6 +8893,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv01-funn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-4cfb6668ce548174e7047d3c9ef72d5eedafb123-1280x1920-jpg"
+    },
+    "alt": "Will Ferrell, who plays Buddy",
+    "caption": "Will Ferrell, who plays Buddy.",
+    "credit": "Photo: Adam Chitayat / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Will_Ferrell_at_the_2024_Toronto_International_Film_Festival_5.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1920
+    }
+   },
+   {
     "_key": "k0023",
     "_type": "block",
     "style": "normal",
@@ -8015,6 +9005,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv02-funn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-68eec1f1a4742d63d764de1a3680939a890efa7d-1280x853-jpg"
+    },
+    "alt": "Tim Allen, who plays Scott Calvin",
+    "caption": "Tim Allen, who plays Scott Calvin.",
+    "credit": "Photo: Alan Light / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tim_Allen_(2078372688).jpg",
+    "license": "CC BY 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
+   },
+   {
     "_key": "k0034",
     "_type": "block",
     "style": "normal",
@@ -8043,6 +9051,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv03-funn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-ca0a76eabe38528fea4248a313eaa63a6aca9b2b-1280x1518-jpg"
+    },
+    "alt": "Arnold Schwarzenegger, who plays Howard Langston",
+    "caption": "Arnold Schwarzenegger, who plays Howard Langston.",
+    "credit": "Photo: Mario Pena / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arnold_Schwarzenegger_September_2017.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1518
+    }
+   },
+   {
     "_key": "k0038",
     "_type": "block",
     "style": "normal",
@@ -8069,6 +9095,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv04-funn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-7cd9f222d55e94fea2139add2d8374d024926af5-1280x856-jpg"
+    },
+    "alt": "Danny DeVito, who plays Buddy Hall",
+    "caption": "Danny DeVito, who plays Buddy Hall.",
+    "credit": "Photo: Mario A. P. / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danny_DeVito.jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 856
+    }
    },
    {
     "_key": "k0042",
@@ -8113,6 +9157,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv05-funn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-affb30016d9df8e3bcc64813893616c7e45989fd-1280x1673-jpg"
+    },
+    "alt": "Chevy Chase, who plays Clark Griswold",
+    "caption": "Chevy Chase, who plays Clark Griswold.",
+    "credit": "Photo: David Shankbone / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chevy_Chase_at_the_2008_Tribeca_Film_Festival.JPG",
+    "license": "CC BY 3.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1673
+    }
+   },
+   {
     "_key": "k0048",
     "_type": "block",
     "style": "normal",
@@ -8139,6 +9201,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv06-funn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-401c90a2645c061eb38cd4bffc0bce3774ebb874-1280x1707-jpg"
+    },
+    "alt": "Bill Murray, who plays Frank Cross",
+    "caption": "Bill Murray, who plays Frank Cross.",
+    "credit": "Photo: Harald Krichel / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bill_Murray-8882.jpg",
+    "license": "CC BY-SA 3.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1707
+    }
    },
    {
     "_key": "k0052",
@@ -8169,6 +9249,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv07-funn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-ee07259e4c8aeea3ed154bf4ff02d99402c95694-1280x850-jpg"
+    },
+    "alt": "Billy Bob Thornton, who plays Willie Soke",
+    "caption": "Billy Bob Thornton, who plays Willie Soke.",
+    "credit": "U.S. Navy photo by Mass Communication Specialist 2nd Class Thomas J. Miller — public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_090810-N-1232M-334_Actor_and_musician_Billy_Bob_Thornton_and_special_guest_The_Boxmasters_entertain_Sailors_from_various_commands_at_Naval_Station_Great_Lakes_during_a_free_concert_on_Ross_Field.jpg",
+    "license": "Public domain",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 850
+    }
+   },
+   {
     "_key": "k0056",
     "_type": "block",
     "style": "normal",
@@ -8197,6 +9295,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv08-funn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-018c7fd0d88ca66cfebf9839150b38b761950f16-1280x1280-jpg"
+    },
+    "alt": "Reese Witherspoon, who co-headlines the film",
+    "caption": "Reese Witherspoon, who co-headlines the film.",
+    "credit": "Photo: Mr. Bombdiggity / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reese_Whiterspoon_3495.jpg",
+    "license": "CC BY 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1280
+    }
+   },
+   {
     "_key": "k0060",
     "_type": "block",
     "style": "normal",
@@ -8223,6 +9339,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv09-funn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-6ffb701b37556c3ea7c67547e776bb8cb8dfb1e2-1280x853-jpg"
+    },
+    "alt": "Vince Vaughn, who plays Fred Claus",
+    "caption": "Vince Vaughn, who plays Fred Claus.",
+    "credit": "Photo: Gage Skidmore / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vince_Vaughn_%26_Greg_Lukianoff.jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
    },
    {
     "_key": "k0066",
@@ -8267,6 +9401,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv10-funn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-dc82aec669e301a0793018be8d43393b705adb10-1280x1745-jpg"
+    },
+    "alt": "Jamie Lee Curtis, who plays Nora Krank",
+    "caption": "Jamie Lee Curtis, who plays Nora Krank.",
+    "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jamie_Lee_Curtis_(41851191720)_(cropped).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1745
+    }
+   },
+   {
     "_key": "k0070",
     "_type": "block",
     "style": "normal",
@@ -8293,6 +9445,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv11-funn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-57885da19da8e15e06494e44029cbc9031627ded-1280x853-jpg"
+    },
+    "alt": "Joseph Gordon-Levitt, who co-headlines the film",
+    "caption": "Joseph Gordon-Levitt, who co-headlines the film.",
+    "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Gordon-Levitt_(28425668962).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
    },
    {
     "_key": "k0074",
@@ -8323,6 +9493,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv12-funn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-4fcaa43b38b8000d4b3a500b0e07b91cfc773dac-1280x850-jpg"
+    },
+    "alt": "Jennifer Aniston, who plays Carol Vanstone",
+    "caption": "Jennifer Aniston, who plays Carol Vanstone.",
+    "credit": "Photo: InSapphoWeTrust from Los Angeles, California, USA / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jennifer_Aniston_Handprints_(5940508359).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 850
+    }
+   },
+   {
     "_key": "k0078",
     "_type": "block",
     "style": "normal",
@@ -8349,6 +9537,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv13-funn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-ccc71b0fc5f10c4bb0dc95066a95d64a37712082-1280x854-jpg"
+    },
+    "alt": "Neil Patrick Harris, who plays a version of himself",
+    "caption": "Neil Patrick Harris, who plays a version of himself.",
+    "credit": "Photo: Harald Krichel / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neil_Patrick_Harris-2952.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 854
+    }
    },
    {
     "_key": "k0082",
@@ -8379,6 +9585,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv14-funn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-ea411359c24d27a6bada3127a91484cfa692e366-1280x853-jpg"
+    },
+    "alt": "Ryan Reynolds, who plays Chris Brander",
+    "caption": "Ryan Reynolds, who plays Chris Brander.",
+    "credit": "Photo: dtstuff9 / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ryan_Reynolds_at_TIFF_2014.jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
+   },
+   {
     "_key": "k0086",
     "_type": "block",
     "style": "normal",
@@ -8405,6 +9629,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv15-funn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-d5d3e205efe5e7859d0385be0e48a5ad581c31bf-1280x853-jpg"
+    },
+    "alt": "Ben Affleck, who plays Drew Latham",
+    "caption": "Ben Affleck, who plays Drew Latham.",
+    "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ben_Affleck_2016_San_Diego_Comicon_2016-07-23.jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
    },
    {
     "_key": "k0090",
@@ -8449,6 +9691,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv16-funn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-f2dd81e15f04d96b8b1fe0a3884c287d6511ffb8-1920x1440-jpg"
+    },
+    "alt": "The fireplace and Christmas tree inside the A Christmas Story House museum in Cleveland, Ohio",
+    "caption": "Inside the A Christmas Story House in Cleveland.",
+    "credit": "Photo: HeatherMarieKosur / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fireplace_and_Christmas_Tree,_House_from_a_Christmas_Story,_Cleveland,_Ohio,_March_26,_2016.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1920,
+     "height": 1440
+    }
+   },
+   {
     "_key": "k0096",
     "_type": "block",
     "style": "normal",
@@ -8475,6 +9735,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv17-funn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-f1ea6c76c9a36fca8c680c2ec70e91c50ca1a891-1280x851-jpg"
+    },
+    "alt": "Eddie Murphy, who plays Billy Ray Valentine",
+    "caption": "Eddie Murphy, who plays Billy Ray Valentine.",
+    "credit": "Photo: Anthony Quintano from Mount Laurel, United States / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eddie_Murphy_Saturday_Night_Live_40th_Anniversary_Red_Carpet_(52631203477).jpg",
+    "license": "CC BY 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 851
+    }
    },
    {
     "_key": "k0100",
@@ -8505,6 +9783,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv18-funn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-ccc71b0fc5f10c4bb0dc95066a95d64a37712082-1280x854-jpg"
+    },
+    "alt": "Neil Patrick Harris, who narrates the film",
+    "caption": "Neil Patrick Harris, who narrates the film.",
+    "credit": "Photo: Harald Krichel / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neil_Patrick_Harris-2952.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 854
+    }
+   },
+   {
     "_key": "k0104",
     "_type": "block",
     "style": "normal",
@@ -8531,6 +9827,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv19-funn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-f194e9b0b0e0ca4c3ce9be301ce4534e21932a37-1280x853-jpg"
+    },
+    "alt": "Paul Giamatti (left), who plays Paul Hunham",
+    "caption": "Paul Giamatti (left), who plays Paul Hunham.",
+    "credit": "Photo: Bryan Berlin / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paul_Giamatti_Paul_Rudd_at_the_2026_New_York_Film_Festival-071.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
    },
    {
     "_key": "k0108",
@@ -8561,6 +9875,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv20-funn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-ea411359c24d27a6bada3127a91484cfa692e366-1280x853-jpg"
+    },
+    "alt": "Ryan Reynolds, who plays Clint Briggs",
+    "caption": "Ryan Reynolds, who plays Clint Briggs.",
+    "credit": "Photo: dtstuff9 / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ryan_Reynolds_at_TIFF_2014.jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
+   },
+   {
     "_key": "k0112",
     "_type": "block",
     "style": "normal",
@@ -8587,6 +9919,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv21-funn",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-c8cd4d6ac7b31f2c31125d6b48fc1241e440af4a-1280x853-jpg"
+    },
+    "alt": "Mark Wahlberg, who plays Dusty Mayron",
+    "caption": "Mark Wahlberg, who plays Dusty Mayron.",
+    "credit": "Photo: Eva Rinaldi / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mark_Wahlberg_(14213278426).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
    },
    {
     "_key": "k0116",
@@ -9046,6 +10396,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv01-roma",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-adb63c6c163a7c0c6bca6014af058bb3e2a4b6f6-1280x964-jpg"
+    },
+    "alt": "Hugh Grant, who plays the Prime Minister",
+    "caption": "Hugh Grant, who plays the Prime Minister.",
+    "credit": "Photo: ManoSolo13241324 / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hugh_Grant_2023.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 964
+    }
+   },
+   {
     "_key": "k0166",
     "_type": "block",
     "style": "normal",
@@ -9072,6 +10440,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv02-roma",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-6b926f071113d4ff5fdf285ed32defd713e1fe58-1280x1920-jpg"
+    },
+    "alt": "Kate Winslet, who plays Iris Simpkins",
+    "caption": "Kate Winslet, who plays Iris Simpkins.",
+    "credit": "Photo: https://www.flickr.com/photos/drlovell/ / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kate_Winslet_in_2023_(1).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1920
+    }
    },
    {
     "_key": "k0170",
@@ -9102,6 +10488,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv03-roma",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-ac2ae5dd4eadbcad90a322d5ab683191e367e5ab-1280x1187-jpg"
+    },
+    "alt": "Emilia Clarke, who plays Kate",
+    "caption": "Emilia Clarke, who plays Kate.",
+    "credit": "Photo: Gage Skidmore / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emilia_Clarke_by_Gage_Skidmore_2_(cropped).jpg",
+    "license": "CC BY-SA 3.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1187
+    }
+   },
+   {
     "_key": "k0174",
     "_type": "block",
     "style": "normal",
@@ -9128,6 +10532,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv04-roma",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-e85f6b70e4f5565357dd766157100e4980968528-1280x1424-jpg"
+    },
+    "alt": "Renée Zellweger, who plays Bridget Jones",
+    "caption": "Renée Zellweger, who plays Bridget Jones.",
+    "credit": "Photo: Wikimedia Commons contributor / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ren%C3%A9e_Zellweger_(Berlin_Film_Festival_2009)-2.jpg",
+    "license": "CC BY 3.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1424
+    }
    },
    {
     "_key": "k0178",
@@ -9158,6 +10580,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv05-roma",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-cd9dd1c5eb21411f4c42c3074e0ea22c81a10295-1280x1712-jpg"
+    },
+    "alt": "Diane Keaton, who plays Sybil Stone",
+    "caption": "Diane Keaton, who plays Sybil Stone.",
+    "credit": "Photo: es:Ruven Afanador / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diane_Keaton_2012-1.jpg",
+    "license": "CC BY-SA 3.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1712
+    }
+   },
+   {
     "_key": "k0182",
     "_type": "block",
     "style": "normal",
@@ -9184,6 +10624,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv06-roma",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-bd1d36f4b0b53930ecf222afea38d6ddea2275a3-1280x1280-jpg"
+    },
+    "alt": "Sandra Bullock, who plays Lucy Moderatz",
+    "caption": "Sandra Bullock, who plays Lucy Moderatz.",
+    "credit": "Photo: Mr. Bombdiggity / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandra_Bullock_3228.jpg",
+    "license": "CC BY 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1280
+    }
    },
    {
     "_key": "k0188",
@@ -9226,6 +10684,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv07-roma",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-3507504b39b51ef1d0f1f81278fe69e9bbb80858-1280x855-jpg"
+    },
+    "alt": "John Cusack, who plays Jonathan Trager",
+    "caption": "John Cusack, who plays Jonathan Trager.",
+    "credit": "Photo: John Cusack / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Cusack_Headshot.jpg",
+    "license": "CC BY-SA 3.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 855
+    }
    },
    {
     "_key": "k0192",
@@ -9284,6 +10760,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv08-roma",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-84aa491d74e79779a36f448e49467537696683ad-1280x851-jpg"
+    },
+    "alt": "Michael Urie (second from right), who plays Peter",
+    "caption": "Michael Urie (second from right), who plays Peter.",
+    "credit": "Photo: MingleMediaTVNetwork / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brandon_Routh,_David_Krumholtz,_Michael_Urie,_Sophia_Bush.jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 851
+    }
+   },
+   {
     "_key": "k0200",
     "_type": "block",
     "style": "normal",
@@ -9310,6 +10804,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv09-roma",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-3a806b8ba5e5586349e37091d73a850e6e52a44b-1280x853-jpg"
+    },
+    "alt": "Nina Dobrev, who plays Natalie Bauer",
+    "caption": "Nina Dobrev, who plays Natalie Bauer.",
+    "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nina_Dobrev_(7604970280).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
    },
    {
     "_key": "k0204",
@@ -9340,6 +10852,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv10-roma",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-bdf4ac4b0240bd335279cb55183aa9910bdd0513-1280x1707-jpg"
+    },
+    "alt": "Emma Roberts, who plays Sloane",
+    "caption": "Emma Roberts, who plays Sloane.",
+    "credit": "Photo: Bryan Berlin / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emma_Roberts_After_The_Hunt-04.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1707
+    }
+   },
+   {
     "_key": "k0208",
     "_type": "block",
     "style": "normal",
@@ -9366,6 +10896,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv11-roma",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-33769285263be55bb06409af3dfdb3bbf2302fa3-1280x854-jpg"
+    },
+    "alt": "Lindsay Lohan, who plays Sierra Belmont",
+    "caption": "Lindsay Lohan, who plays Sierra Belmont.",
+    "credit": "Photo: Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lindsay_Lohan_(54463850402).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 854
+    }
    },
    {
     "_key": "k0212",
@@ -9396,6 +10944,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv101-roma",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-fb0836fe82e308c863fce221cd695fe7ad797603-1280x1897-jpg"
+    },
+    "alt": "Dustin Milligan, who plays Jack",
+    "caption": "Dustin Milligan, who plays Jack.",
+    "credit": "Photo: alimartell / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DustinMilliganCropped.jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1897
+    }
+   },
+   {
     "_key": "k0216",
     "_type": "block",
     "style": "normal",
@@ -9422,6 +10988,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv102-roma",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-8b91356a25196d69169c3be3455a2b79d71b0b5d-1280x853-jpg"
+    },
+    "alt": "Christina Milian, who plays Layla",
+    "caption": "Christina Milian, who plays Layla.",
+    "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christina_Milian_(29569841364).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
    },
    {
     "_key": "k0220",
@@ -9452,6 +11036,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv12-roma",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-709ce70e50ccd85fbbecad18ac195eb489d2f426-1280x853-jpg"
+    },
+    "alt": "Justin Hartley, who plays Jacob Turner",
+    "caption": "Justin Hartley, who plays Jacob Turner.",
+    "credit": "Photo: Daniel Benavides from Austin, TX / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Justin_Hartley_(40065933734).jpg",
+    "license": "CC BY 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
+   },
+   {
     "_key": "k0224",
     "_type": "block",
     "style": "normal",
@@ -9478,6 +11080,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv13-roma",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-94fb4fd77308fee3853551aecc9a6a83cadda6c1-1280x853-jpg"
+    },
+    "alt": "Rose McIver, who plays Amber Moore",
+    "caption": "Rose McIver, who plays Amber Moore.",
+    "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rose_McIver_(16870535558).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
    },
    {
     "_key": "k0228",
@@ -9550,6 +11170,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv14-roma",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-7c1c2088b67f5de5bc567cba1d57435de7c69b8a-1280x960-jpg"
+    },
+    "alt": "Zoey Deutch, who plays Rachel Meyer",
+    "caption": "Zoey Deutch, who plays Rachel Meyer.",
+    "credit": "Photo: Harald Krichel / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zoey_Deutch-5656.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
     "_key": "k0238",
     "_type": "block",
     "style": "normal",
@@ -9576,6 +11214,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv15-roma",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-419425212e63205476eda41b0499e226aa6ed2a2-1280x1991-jpg"
+    },
+    "alt": "Asa Butterfield, who plays James",
+    "caption": "Asa Butterfield, who plays James.",
+    "credit": "Photo: https://www.flickr.com/photos/greg2600 / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asa_Butterfield_in_2019_(cropped1).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1991
+    }
    },
    {
     "_key": "k0242",
@@ -9606,6 +11262,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv16-roma",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-b8f63595a5cd0c6900b773a483dc6721f8af30ca-1280x1812-png"
+    },
+    "alt": "Leighton Meester, who plays Holly",
+    "caption": "Leighton Meester, who plays Holly.",
+    "credit": "Photo: David Shankbone / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leighton_Meester_2_by_David_Shankbone_cropped.png",
+    "license": "CC BY-SA 3.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1812
+    }
+   },
+   {
     "_key": "k0246",
     "_type": "block",
     "style": "normal",
@@ -9634,6 +11308,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv17-roma",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-16bcf85711520f7eef7bddc718405ad63fb64415-1280x960-jpg"
+    },
+    "alt": "Kristen Stewart, who plays Abby Holland",
+    "caption": "Kristen Stewart, who plays Abby Holland.",
+    "credit": "Photo: Romain Brami / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kristen_Stewart_2011.jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
     "_key": "k0250",
     "_type": "block",
     "style": "normal",
@@ -9660,6 +11352,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv18-roma",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-ae658ea21be784af9bcbe113ec75f02e50b253cf-1280x1567-jpg"
+    },
+    "alt": "John Goodman, who plays Sam Cooper",
+    "caption": "John Goodman, who plays Sam Cooper.",
+    "credit": "Photo: David Shankbone / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Goodman_by_David_Shankbone.jpg",
+    "license": "CC BY-SA 3.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1567
+    }
    },
    {
     "_key": "k0254",
@@ -10012,6 +11722,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv01-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-fda26b5ff6c0975e0523ab055d268741945a212d-1280x1581-jpg"
+    },
+    "alt": "Bruce Willis, who plays John McClane",
+    "caption": "Bruce Willis, who plays John McClane.",
+    "credit": "Photo: Gage Skidmore / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bruce_Willis_by_Gage_Skidmore_2.jpg",
+    "license": "CC BY-SA 3.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1581
+    }
+   },
+   {
     "_key": "k0293",
     "_type": "block",
     "style": "normal",
@@ -10060,6 +11788,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv02-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-4cfb6668ce548174e7047d3c9ef72d5eedafb123-1280x1920-jpg"
+    },
+    "alt": "Will Ferrell, who plays Buddy",
+    "caption": "Will Ferrell, who plays Buddy.",
+    "credit": "Photo: Adam Chitayat / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Will_Ferrell_at_the_2024_Toronto_International_Film_Festival_5.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1920
+    }
+   },
+   {
     "_key": "k0297",
     "_type": "block",
     "style": "normal",
@@ -10102,6 +11848,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv03-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-a0bc485c4f464e144ab2a63ebbc1b282399d71e5-1280x960-jpg"
+    },
+    "alt": "Dwayne Johnson, who plays Callum Drift",
+    "caption": "Dwayne Johnson, who plays Callum Drift.",
+    "credit": "Photo: Harald Krichel / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dwayne_Johnson-1832.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
     "_key": "k0303",
     "_type": "block",
     "style": "normal",
@@ -10130,6 +11894,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv04-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-f1ea6c76c9a36fca8c680c2ec70e91c50ca1a891-1280x851-jpg"
+    },
+    "alt": "Eddie Murphy, who plays Chris Carver",
+    "caption": "Eddie Murphy, who plays Chris Carver.",
+    "credit": "Photo: Anthony Quintano from Mount Laurel, United States / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eddie_Murphy_Saturday_Night_Live_40th_Anniversary_Red_Carpet_(52631203477).jpg",
+    "license": "CC BY 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 851
+    }
+   },
+   {
     "_key": "k0307",
     "_type": "block",
     "style": "normal",
@@ -10156,6 +11938,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv05-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-8bf029f3cb896dc2a60c71d5b67c44adf09ac0a4-975x1216-jpg"
+    },
+    "alt": "Michelle Pfeiffer, who headlines the film",
+    "caption": "Michelle Pfeiffer, who headlines the film.",
+    "credit": "Photo: Jeremiah Christopher / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelle_Pfeiffer_2007.jpg",
+    "license": "CC BY 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 975,
+     "height": 1216
+    }
    },
    {
     "_key": "k0311",
@@ -10214,6 +12014,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv06-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-7c1c2088b67f5de5bc567cba1d57435de7c69b8a-1280x960-jpg"
+    },
+    "alt": "Zoey Deutch, who plays Rachel Meyer",
+    "caption": "Zoey Deutch, who plays Rachel Meyer.",
+    "credit": "Photo: Harald Krichel / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zoey_Deutch-5656.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
     "_key": "k0322",
     "_type": "block",
     "style": "normal",
@@ -10260,6 +12078,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv101-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-c6c19b611aa0ed17f9ba44b5474510fdbd829424-1280x853-jpg"
+    },
+    "alt": "Lego-style Batman (third from left) and friends, cosplayed at WonderCon",
+    "caption": "Lego-style Batman (third from left) and friends, cosplayed at WonderCon.",
+    "credit": "Photo: Mooshuu from San Diego / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wondercon_2015-7248_(16443468123).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
    },
    {
     "_key": "k0329",
@@ -11095,6 +12931,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv01-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-4cfb6668ce548174e7047d3c9ef72d5eedafb123-1280x1920-jpg"
+    },
+    "alt": "Will Ferrell, who plays Buddy",
+    "caption": "Will Ferrell, who plays Buddy.",
+    "credit": "Photo: Adam Chitayat / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Will_Ferrell_at_the_2024_Toronto_International_Film_Festival_5.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1920
+    }
+   },
+   {
     "_key": "k0434",
     "_type": "block",
     "style": "normal",
@@ -11169,6 +13023,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv02-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-affb30016d9df8e3bcc64813893616c7e45989fd-1280x1673-jpg"
+    },
+    "alt": "Chevy Chase, who plays Clark Griswold",
+    "caption": "Chevy Chase, who plays Clark Griswold.",
+    "credit": "Photo: David Shankbone / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chevy_Chase_at_the_2008_Tribeca_Film_Festival.JPG",
+    "license": "CC BY 3.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1673
+    }
+   },
+   {
     "_key": "k0442",
     "_type": "block",
     "style": "normal",
@@ -11197,6 +13069,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv03-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-d1fab0075f741870963ec1e0302f9d40cb6ef711-1280x1098-jpg"
+    },
+    "alt": "Tom Hanks, who voices the Conductor",
+    "caption": "Tom Hanks, who voices the Conductor.",
+    "credit": "Photo: Frankie Fouganthin / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tom_Hanks_in_Stockholm_2022.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1098
+    }
+   },
+   {
     "_key": "k0446",
     "_type": "block",
     "style": "normal",
@@ -11223,6 +13113,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv04-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-018c7fd0d88ca66cfebf9839150b38b761950f16-1280x1280-jpg"
+    },
+    "alt": "Reese Witherspoon, who co-headlines the film",
+    "caption": "Reese Witherspoon, who co-headlines the film.",
+    "credit": "Photo: Mr. Bombdiggity / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reese_Whiterspoon_3495.jpg",
+    "license": "CC BY 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1280
+    }
    },
    {
     "_key": "k0450",
@@ -11267,6 +13175,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv05-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-ccc71b0fc5f10c4bb0dc95066a95d64a37712082-1280x854-jpg"
+    },
+    "alt": "Neil Patrick Harris, who narrates the film",
+    "caption": "Neil Patrick Harris, who narrates the film.",
+    "credit": "Photo: Harald Krichel / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neil_Patrick_Harris-2952.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 854
+    }
+   },
+   {
     "_key": "k0456",
     "_type": "block",
     "style": "normal",
@@ -11293,6 +13219,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv101-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-f2dd81e15f04d96b8b1fe0a3884c287d6511ffb8-1920x1440-jpg"
+    },
+    "alt": "The Parker family house in Cleveland — the sequel brings the family back to it",
+    "caption": "The Parker family house in Cleveland — the sequel brings the family back to it.",
+    "credit": "Photo: HeatherMarieKosur / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fireplace_and_Christmas_Tree,_House_from_a_Christmas_Story,_Cleveland,_Ohio,_March_26,_2016.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1920,
+     "height": 1440
+    }
    },
    {
     "_key": "k0460",
@@ -12102,6 +14046,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv01-anim",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-479cd9943cf2d5d220e19fd7242d8c05291612a8-1280x960-jpg"
+    },
+    "alt": "Jason Schwartzman, who voices Jesper",
+    "caption": "Jason Schwartzman, who voices Jesper.",
+    "credit": "Photo: Harald Krichel / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jason_Schwartzman-67790.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
     "_key": "k0561",
     "_type": "block",
     "style": "normal",
@@ -12128,6 +14090,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv02-anim",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-302e0694b0542d4b88944978f7fdbc376945d8ec-1280x853-jpg"
+    },
+    "alt": "Brian Cox, who voices Santa Claus",
+    "caption": "Brian Cox, who voices Santa Claus.",
+    "credit": "Photo: Xuthoria / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ICLR_2025_-_Brian_Cox_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
    },
    {
     "_key": "k0565",
@@ -12228,6 +14208,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv03-anim",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-29856bdf6127957de0abf8386aa645e374d974be-1280x853-jpg"
+    },
+    "alt": "Tim Burton, the film's creator and producer",
+    "caption": "Tim Burton, the film's creator and producer.",
+    "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tim_Burton_(7587107898).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
+   },
+   {
     "_key": "k0579",
     "_type": "block",
     "style": "normal",
@@ -12256,6 +14254,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv04-anim",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-5219a28c371c59d38533fbce5d4ace903145e413-1096x1692-jpg"
+    },
+    "alt": "John Leech’s 1843 illustration for Dickens’s A Christmas Carol",
+    "caption": "John Leech’s 1843 illustration for Dickens’s A Christmas Carol.",
+    "credit": "John Leech (1843) — public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ghost_of_Christmas_Present_John_Leech_1843.jpg",
+    "license": "Public domain",
+    "imageType": "other",
+    "dims": {
+     "width": 1096,
+     "height": 1692
+    }
+   },
+   {
     "_key": "k0583",
     "_type": "block",
     "style": "normal",
@@ -12282,6 +14298,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv05-anim",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-f34d5998a3a12505aa794cf2942db771cd8e1655-1280x1920-jpg"
+    },
+    "alt": "Josh Gad, who voices Olaf",
+    "caption": "Josh Gad, who voices Olaf.",
+    "credit": "Photo: Bea Phi / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Josh_Gad_at_LA_Book_Fest_2025_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 1920
+    }
    },
    {
     "_key": "k0587",
@@ -13049,6 +15083,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv01-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-c7a753d49d685567fde92a8db3509348bc25bd39-1280x965-jpg"
+    },
+    "alt": "Jim Carrey, who plays the Grinch",
+    "caption": "Jim Carrey, who plays the Grinch.",
+    "credit": "Photo: Tabercil / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jim_Carrey_star_on_Walk_of_Fame.jpg",
+    "license": "CC BY-SA 3.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 965
+    }
+   },
+   {
     "_key": "k0683",
     "_type": "block",
     "style": "normal",
@@ -13075,6 +15127,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv02-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-84788523a4d96adf474804ea1dd12b1fa6fc9884-1280x960-jpg"
+    },
+    "alt": "Benedict Cumberbatch, who voices the Grinch",
+    "caption": "Benedict Cumberbatch, who voices the Grinch.",
+    "credit": "Photo: Harald Krichel / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benedict_Cumberbatch-67554.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 960
+    }
    },
    {
     "_key": "k0687",
@@ -13117,6 +15187,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv03-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-06ceb96c3b6b6422a4ed06be213a3759e70e6c27-1280x960-jpg"
+    },
+    "alt": "Melissa McCarthy, who plays Flora the genie",
+    "caption": "Melissa McCarthy, who plays Flora the genie.",
+    "credit": "Photo: https://www.flickr.com/photos/greg2600 / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melissa_McCarthy_in_2019.jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 960
+    }
    },
    {
     "_key": "k0693",
@@ -13259,6 +15347,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv04-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-10d55a966e00bf46a29a67e7a28ac9ec61705d1e-1298x964-jpg"
+    },
+    "alt": "George Bailey (James Stewart) in It's a Wonderful Life (1946)",
+    "caption": "James Stewart as George Bailey.",
+    "credit": "Trailer still, It's a Wonderful Life (1946) — public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wonderfullife_trailer_1.jpg",
+    "license": "Public domain",
+    "imageType": "still",
+    "dims": {
+     "width": 1298,
+     "height": 964
+    }
+   },
+   {
     "_key": "k0713",
     "_type": "block",
     "style": "normal",
@@ -13285,6 +15391,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv05-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-adb63c6c163a7c0c6bca6014af058bb3e2a4b6f6-1280x964-jpg"
+    },
+    "alt": "Hugh Grant, who plays the Prime Minister",
+    "caption": "Hugh Grant, who plays the Prime Minister.",
+    "credit": "Photo: ManoSolo13241324 / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hugh_Grant_2023.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 964
+    }
    },
    {
     "_key": "k0717",
@@ -13315,6 +15439,24 @@
     "markDefs": []
    },
    {
+    "_type": "image",
+    "_key": "mv06-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-04fc3ea97156663fcb5717cffb0b7883237edd78-1280x854-jpg"
+    },
+    "alt": "Taye Diggs, who plays Harper Stewart",
+    "caption": "Taye Diggs, who plays Harper Stewart.",
+    "credit": "Photo: Colleen Sturtevant / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taye_Diggs_at_the_Alza_Film_Festival.jpg",
+    "license": "CC BY-SA 4.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 854
+    }
+   },
+   {
     "_key": "k0721",
     "_type": "block",
     "style": "normal",
@@ -13341,6 +15483,24 @@
      }
     ],
     "markDefs": []
+   },
+   {
+    "_type": "image",
+    "_key": "mv07-chri",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-1c74115b806b9041c1b3d63edfe0474dfb7dd930-1280x853-jpg"
+    },
+    "alt": "Danny Glover, who plays Walter Meyers",
+    "caption": "Danny Glover, who plays Walter Meyers.",
+    "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danny_Glover_(14200214650).jpg",
+    "license": "CC BY-SA 2.0",
+    "imageType": "stock",
+    "dims": {
+     "width": 1280,
+     "height": 853
+    }
    },
    {
     "_key": "k0725",
