@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="A family sofa in front of a Christmas tree and fireplace with stockings">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e1a24"/><stop offset="1" stop-color="#472433"/></linearGradient>
+    <radialGradient id="fire" cx="0.5" cy="0.6" r="0.55"><stop offset="0" stop-color="#ffb45e" stop-opacity="0.55"/><stop offset="1" stop-color="#ffb45e" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#wall)"/>
+  <rect y="740" width="1600" height="160" fill="#241318"/>
+  <g transform="translate(1180 210)">
+    <rect x="-210" y="0" width="420" height="530" fill="#5c2e2a"/>
+    <rect x="-235" y="-26" width="470" height="34" rx="8" fill="#7a4238"/>
+    <path d="M-120 530 L-120 300 Q-120 210 0 210 Q120 210 120 300 L120 530 Z" fill="#1d0f10"/>
+    <rect width="1600" height="900" x="-1180" y="-210" fill="url(#fire)"/>
+    <path d="M0 520 C -70 440 -46 350 0 300 C 46 350 70 440 0 520 Z" fill="#ff8a3c"/>
+    <path d="M0 520 C -40 460 -26 400 0 366 C 26 400 40 460 0 520 Z" fill="#ffd98a"/>
+    <rect x="-86" y="512" width="172" height="26" rx="12" fill="#4a2f22"/>
+    <g>
+      <path d="M-160 8 L-118 8 L-118 74 Q-118 104 -88 104 L-76 104 Q-58 104 -58 86 Q-58 70 -74 66 L-118 56 Z" fill="#c22e3e"/>
+      <rect x="-164" y="0" width="50" height="20" rx="6" fill="#fdf6ec"/>
+      <path d="M118 8 L160 8 L160 56 L204 66 Q220 70 220 86 Q220 104 202 104 L190 104 Q160 104 160 74 Z" fill="#2e7d5b" transform="translate(-42 0)"/>
+      <rect x="72" y="0" width="50" height="20" rx="6" fill="#fdf6ec"/>
+    </g>
+  </g>
+  <g transform="translate(330 190)">
+    <path d="M0 0 L86 170 L42 170 L118 330 L62 330 L142 500 L-142 500 L-62 330 L-118 330 L-42 170 L-86 170 Z" fill="#14524a"/>
+    <path transform="translate(0 -34)" d="M0 -34 L9 -10 L34 -10 L14 5 L21 30 L0 15 L-21 30 L-14 5 L-34 -10 L-9 -10 Z" fill="#ffd98a"/>
+    <g><circle cx="0" cy="120" r="14" fill="#e2492f"/><circle cx="-52" cy="240" r="13" fill="#ffb45e"/><circle cx="56" cy="250" r="13" fill="#7fd1c0"/><circle cx="-84" cy="380" r="15" fill="#ffd98a"/><circle cx="0" cy="400" r="14" fill="#e2492f"/><circle cx="88" cy="385" r="15" fill="#ffb45e"/></g>
+    <rect x="-20" y="500" width="40" height="52" fill="#4a2f22"/>
+    <g><rect x="-150" y="520" width="72" height="58" fill="#c22e3e"/><rect x="-122" y="520" width="16" height="58" fill="#ffd98a"/><rect x="86" y="528" width="60" height="50" fill="#2e7d5b"/><rect x="108" y="528" width="15" height="50" fill="#fdf6ec"/></g>
+  </g>
+  <g>
+    <path d="M520 900 L520 700 Q520 640 600 640 L1000 640 Q1080 640 1080 700 L1080 900 Z" fill="#6e2434"/>
+    <rect x="492" y="742" width="72" height="158" rx="20" fill="#571c29"/><rect x="1036" y="742" width="72" height="158" rx="20" fill="#571c29"/>
+    <rect x="596" y="668" width="196" height="120" rx="22" fill="#7f2c3f"/><rect x="808" y="668" width="196" height="120" rx="22" fill="#7f2c3f"/>
+    <circle cx="694" cy="612" r="40" fill="#2b1a20"/><circle cx="906" cy="612" r="40" fill="#2b1a20"/>
+    <path d="M640 900 L640 700 Q640 648 694 648 Q748 648 748 700 L748 900 Z" fill="#2b1a20"/>
+    <path d="M852 900 L852 700 Q852 648 906 648 Q960 648 960 700 L960 900 Z" fill="#2b1a20"/>
+    <circle cx="800" cy="646" r="30" fill="#2b1a20"/>
+    <path d="M758 900 L758 726 Q758 682 800 682 Q842 682 842 726 L842 900 Z" fill="#2b1a20"/>
+  </g>
+  <g fill="#ffffff" opacity="0.55"><circle cx="560" cy="178" r="3"/><circle cx="1365" cy="148" r="3"/><circle cx="491" cy="125" r="3"/><circle cx="175" cy="139" r="3.5"/><circle cx="91" cy="250" r="3"/><circle cx="1431" cy="37" r="3.5"/><circle cx="330" cy="73" r="3.5"/><circle cx="953" cy="253" r="3"/><circle cx="555" cy="212" r="3"/><circle cx="1026" cy="249" r="3.5"/><circle cx="910" cy="190" r="2.5"/><circle cx="738" cy="164" r="4.5"/><circle cx="1165" cy="99" r="4.5"/><circle cx="1416" cy="257" r="3"/></g>
+</svg>
