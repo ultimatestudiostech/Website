@@ -16538,6 +16538,24 @@
         "markDefs": []
       },
       {
+        "_type": "image",
+        "_key": "d11peopleweme0",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-4a26f813c22f6b0a4917c9d265c6a7129e859d17-1280x1924-jpg"
+        },
+        "alt": "Tom Blyth, who plays Alex",
+        "caption": "Tom Blyth, who plays Alex.",
+        "credit": "Photo: PhilipRomano / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:TomBlyth-byPhilipRomano.jpg",
+        "license": "CC BY-SA 4.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 1924
+        }
+      },
+      {
         "_key": "k0029",
         "_type": "block",
         "style": "normal",
@@ -16566,6 +16584,24 @@
         "markDefs": []
       },
       {
+        "_type": "image",
+        "_key": "d11voicemails1",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-1caf2565b7bae19112c627d2c278c8f0fc50d0b6-1280x555-jpg"
+        },
+        "alt": "Nick Robinson (centre), who plays Wes",
+        "caption": "Nick Robinson (centre), who plays Wes.",
+        "credit": "Photo: The MacGuffin / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greg_Berlanti,_Nick_Robinson_%26_Alexandra_Shipp_Interview_-_Love,_Simon.jpg",
+        "license": "CC BY 3.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 555
+        }
+      },
+      {
         "_key": "k0033",
         "_type": "block",
         "style": "normal",
@@ -16592,6 +16628,24 @@
           }
         ],
         "markDefs": []
+      },
+      {
+        "_type": "image",
+        "_key": "d11guardingst2",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-b8f63595a5cd0c6900b773a483dc6721f8af30ca-1280x1812-png"
+        },
+        "alt": "Leighton Meester, who plays Hannah",
+        "caption": "Leighton Meester, who plays Hannah.",
+        "credit": "Photo: David Shankbone / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leighton_Meester_2_by_David_Shankbone_cropped.png",
+        "license": "CC BY-SA 3.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 1812
+        }
       },
       {
         "_key": "k0040",
@@ -16640,6 +16694,24 @@
           }
         ],
         "markDefs": []
+      },
+      {
+        "_type": "image",
+        "_key": "d11inaholidaz3",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-7cce9823bb7ced2141dfb98e6fd8745135cb8898-1280x853-jpg"
+        },
+        "alt": "Rob Lowe (left), who plays Benny",
+        "caption": "Rob Lowe (left), who plays Benny.",
+        "credit": "Photo: dodge challenger1 / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rob_Lowe_and_David_Spade.jpg",
+        "license": "CC BY 2.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 853
+        }
       },
       {
         "_key": "k0044",
@@ -16698,6 +16770,24 @@
         "markDefs": []
       },
       {
+        "_type": "image",
+        "_key": "d11setitup4",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-7c1c2088b67f5de5bc567cba1d57435de7c69b8a-1280x960-jpg"
+        },
+        "alt": "Zoey Deutch, who plays Harper",
+        "caption": "Zoey Deutch, who plays Harper.",
+        "credit": "Photo: Harald Krichel / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zoey_Deutch-5656.jpg",
+        "license": "CC BY-SA 4.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 960
+        }
+      },
+      {
         "_key": "k0052",
         "_type": "block",
         "style": "normal",
@@ -16724,6 +16814,24 @@
           }
         ],
         "markDefs": []
+      },
+      {
+        "_type": "image",
+        "_key": "d11alwaysbemy5",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-d239ac752c54d0c7385d9e2d7688fc8a18329d0a-1280x1918-jpg"
+        },
+        "alt": "Ali Wong, who plays Sasha",
+        "caption": "Ali Wong, who plays Sasha.",
+        "credit": "Photo: Greg Harries / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ali_Wong_2013.jpg",
+        "license": "CC BY 2.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 1918
+        }
       },
       {
         "_key": "k0056",
@@ -16754,6 +16862,24 @@
         "markDefs": []
       },
       {
+        "_type": "image",
+        "_key": "d11toallthebo6",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-6cc2372549f9c3bce698a18820fcd2a2af5a16c4-1280x1058-jpg"
+        },
+        "alt": "Noah Centineo (left), who plays Peter Kavinsky",
+        "caption": "Noah Centineo (left), who plays Peter Kavinsky.",
+        "credit": "Photo: Mass Communication Specialist 2nd Class Ace Foster / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Actor_Noah_Centineo_Visits_Naval_Station_Norfolk_(5).jpg",
+        "license": "Public domain",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 1058
+        }
+      },
+      {
         "_key": "k0060",
         "_type": "block",
         "style": "normal",
@@ -16780,6 +16906,24 @@
           }
         ],
         "markDefs": []
+      },
+      {
+        "_type": "image",
+        "_key": "d11someonegre7",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-7868a0965d7b3b29db85fe35a0e390d3f47575be-1067x1600-jpg"
+        },
+        "alt": "Gina Rodriguez, who plays Jenny",
+        "caption": "Gina Rodriguez, who plays Jenny.",
+        "credit": "Photo: Dominick D / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gina_Rodriguez_at_2014_PaleyFest.jpg",
+        "license": "CC BY-SA 2.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1067,
+          "height": 1600
+        }
       },
       {
         "_key": "k0064",
@@ -16838,6 +16982,24 @@
         "markDefs": []
       },
       {
+        "_type": "image",
+        "_key": "d11thelovebir8",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-8d38d5b1becf72ab6f7419d6b4c3f2586a3506ae-1280x853-jpg"
+        },
+        "alt": "Kumail Nanjiani, who plays Jibran",
+        "caption": "Kumail Nanjiani, who plays Jibran.",
+        "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kumail_Nanjiani_(48462881452).jpg",
+        "license": "CC BY-SA 2.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 853
+        }
+      },
+      {
         "_key": "k0072",
         "_type": "block",
         "style": "normal",
@@ -16864,6 +17026,24 @@
           }
         ],
         "markDefs": []
+      },
+      {
+        "_type": "image",
+        "_key": "d11hitman9",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-6b340a41cad37e8165c933a481cd25d2b70fa5d6-1280x1920-jpg"
+        },
+        "alt": "Glen Powell, who plays Gary Johnson",
+        "caption": "Glen Powell, who plays Gary Johnson.",
+        "credit": "Photo: Jennifer 8. Lee / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glen_Powell_at_CinemaCon_2025_06.jpg",
+        "license": "CC BY-SA 4.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 1920
+        }
       },
       {
         "_key": "k0076",
@@ -16982,6 +17162,24 @@
         "markDefs": []
       },
       {
+        "_type": "image",
+        "_key": "d11abouttime10",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-d1ea7222e6de4c5bb09e9f48595db900a506e39a-1280x1707-jpg"
+        },
+        "alt": "Bill Nighy, who plays Dad",
+        "caption": "Bill Nighy, who plays Dad.",
+        "credit": "Photo: Harald Krichel / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bill_Nighy-3007.jpg",
+        "license": "CC BY-SA 3.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 1707
+        }
+      },
+      {
         "_key": "k0090",
         "_type": "block",
         "style": "normal",
@@ -17008,6 +17206,24 @@
           }
         ],
         "markDefs": []
+      },
+      {
+        "_type": "image",
+        "_key": "d11knockedup11",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-149b842444885f0a3288a96c5ff0d20be191c753-1280x853-jpg"
+        },
+        "alt": "Seth Rogen, who plays Ben Stone",
+        "caption": "Seth Rogen, who plays Ben Stone.",
+        "credit": "Photo: Colleen Sturtevant / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seth_Rogen_at_the_Sundance_Film_Festival_2026.jpg",
+        "license": "CC BY 4.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 853
+        }
       },
       {
         "_key": "k0094",
@@ -17038,6 +17254,24 @@
         "markDefs": []
       },
       {
+        "_type": "image",
+        "_key": "d11somethings12",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-cd9dd1c5eb21411f4c42c3074e0ea22c81a10295-1280x1712-jpg"
+        },
+        "alt": "Diane Keaton, who plays Erica Barry",
+        "caption": "Diane Keaton, who plays Erica Barry.",
+        "credit": "Photo: es:Ruven Afanador / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diane_Keaton_2012-1.jpg",
+        "license": "CC BY-SA 3.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 1712
+        }
+      },
+      {
         "_key": "k0098",
         "_type": "block",
         "style": "normal",
@@ -17064,6 +17298,24 @@
           }
         ],
         "markDefs": []
+      },
+      {
+        "_type": "image",
+        "_key": "d11tickettopa13",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-7136d14cbe98f41d717a9275c9d488550cccccfe-1280x853-jpg"
+        },
+        "alt": "George Clooney (left), who plays David",
+        "caption": "George Clooney (left), who plays David.",
+        "credit": "Photo: Bryan Berlin / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:George_Clooney_Amal_Clooney_Jay_Kelly-16.jpg",
+        "license": "CC BY-SA 4.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 853
+        }
       },
       {
         "_key": "k0102",
@@ -17094,6 +17346,24 @@
         "markDefs": []
       },
       {
+        "_type": "image",
+        "_key": "d11bros14",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-9c3bdec5660b0e3df5de8cf6d98cea5ac7534fc0-1280x1924-jpg"
+        },
+        "alt": "Billy Eichner, who plays Bobby",
+        "caption": "Billy Eichner, who plays Bobby.",
+        "credit": "Photo: PhilipRomanoPhoto / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:BillyEichner-byPhilipRomano.jpg",
+        "license": "CC BY-SA 4.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 1924
+        }
+      },
+      {
         "_key": "k0106",
         "_type": "block",
         "style": "normal",
@@ -17120,6 +17390,24 @@
           }
         ],
         "markDefs": []
+      },
+      {
+        "_type": "image",
+        "_key": "d11shesgottah15",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-410fed8a81a3bde12f5a390f2cdc5f49b792cec1-1280x1920-jpg"
+        },
+        "alt": "Spike Lee, the film's writer-director",
+        "caption": "Spike Lee, the film's writer-director.",
+        "credit": "Photo: Kolby Ari / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spike_Lee_(1).jpg",
+        "license": "CC BY-SA 4.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 1920
+        }
       },
       {
         "_key": "k0110",
@@ -17789,6 +18077,24 @@
         "markDefs": []
       },
       {
+        "_type": "image",
+        "_key": "d11whitechris16",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-e3a4a40f5c2c24951b76b9102b138d9519420506-1280x1155-jpg"
+        },
+        "alt": "Bing Crosby, who plays Bob Wallace",
+        "caption": "Bing Crosby, who plays Bob Wallace.",
+        "credit": "Public domain / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bing_Crosby.jpg",
+        "license": "Public domain",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 1155
+        }
+      },
+      {
         "_key": "k0190",
         "_type": "block",
         "style": "normal",
@@ -17831,6 +18137,24 @@
         "markDefs": []
       },
       {
+        "_type": "image",
+        "_key": "d11frostythes17",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-8b343e09d42c1e91391036e450a1bd79df49076d-1280x2282-jpg"
+        },
+        "alt": "A snowman — magic hat not included",
+        "caption": "A snowman — magic hat not included.",
+        "credit": "Photo: epSos.de / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Creative_Snowman_Christmas_Decoration_from_Paper.jpg",
+        "license": "CC BY 2.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 2282
+        }
+      },
+      {
         "_key": "k0196",
         "_type": "block",
         "style": "normal",
@@ -17857,6 +18181,24 @@
           }
         ],
         "markDefs": []
+      },
+      {
+        "_type": "image",
+        "_key": "d11santaclaus18",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-258cd466429bc128ac53eea4cacede169cf45f20-1280x1795-jpg"
+        },
+        "alt": "Fred Astaire (left), who narrates the special",
+        "caption": "Fred Astaire (left), who narrates the special.",
+        "credit": "Public domain / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Recueil._Portraits_de_Fred_Astaire,_danseur_(XXe_s.)_-_btv1b8539077g.jpg",
+        "license": "Public domain",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 1795
+        }
       },
       {
         "_key": "k0200",
@@ -17899,6 +18241,24 @@
           }
         ],
         "markDefs": []
+      },
+      {
+        "_type": "image",
+        "_key": "d11scrooge19",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-86b53adef75d40ddcd4c87ba8701ae88b40c8033-786x1024-jpg"
+        },
+        "alt": "Albert Finney, who plays Scrooge",
+        "caption": "Albert Finney, who plays Scrooge.",
+        "credit": "Photo: Mondadori Publishers / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albert_Finney_1966.jpg",
+        "license": "Public domain",
+        "imageType": "stock",
+        "dims": {
+          "width": 786,
+          "height": 1024
+        }
       },
       {
         "_key": "k0206",
@@ -18039,6 +18399,24 @@
           }
         ],
         "markDefs": []
+      },
+      {
+        "_type": "image",
+        "_key": "d11dearsanta20",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-fe9b69eb2ecc3ea937875f374fbc47e19ce81754-1280x1169-jpg"
+        },
+        "alt": "Jack Black (left), who plays Satan",
+        "caption": "Jack Black (left), who plays Satan.",
+        "credit": "Photo: Eva Rinaldi from Sydney Australia / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jack_Black,_Eva_Rinaldi_(25651527161).jpg",
+        "license": "CC BY-SA 2.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 1169
+        }
       },
       {
         "_key": "k0221",
@@ -18299,6 +18677,24 @@
         "markDefs": []
       },
       {
+        "_type": "image",
+        "_key": "d11lastholida21",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-4b1fc95ebf8c5e8ed4582b016707721d9f50c020-1280x1920-jpg"
+        },
+        "alt": "Queen Latifah, who plays Georgia Byrd",
+        "caption": "Queen Latifah, who plays Georgia Byrd.",
+        "credit": "Photo: Zafer / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Queen_Latifah_at_the_2025_Red_Sea_Film_Festival_20251205_(1).jpg",
+        "license": "CC BY 4.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 1920
+        }
+      },
+      {
         "_key": "k0253",
         "_type": "block",
         "style": "normal",
@@ -18325,6 +18721,24 @@
           }
         ],
         "markDefs": []
+      },
+      {
+        "_type": "image",
+        "_key": "d11apawpatrol22",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-63e0b99013f29abeb802f62c8875e92e14c9be29-1280x854-jpg"
+        },
+        "alt": "A very good dog, standing in for the PAW Patrol pups",
+        "caption": "A very good dog, standing in for the PAW Patrol pups.",
+        "credit": "Photo: Kristjan S. / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:German_Shepherd_Dog,_Puppy,_5_months,_Portrait.jpg",
+        "license": "CC BY-SA 4.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 854
+        }
       },
       {
         "_key": "k0260",
@@ -18702,6 +19116,24 @@
         "markDefs": []
       },
       {
+        "_type": "image",
+        "_key": "d11acharliebr23",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-671f234599814c564730ee338d21846614417c2e-1280x850-jpg"
+        },
+        "alt": "Charles M. Schulz (left), creator of Peanuts, at Camp Snoopy",
+        "caption": "Charles M. Schulz (left), creator of Peanuts, at Camp Snoopy.",
+        "credit": "Photo: Orange County Archives / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charles_M._Schulz,_with_Marion_and_Virginia_Knott,_circa_1983.jpg",
+        "license": "CC BY 2.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 850
+        }
+      },
+      {
         "_key": "k0304",
         "_type": "block",
         "style": "normal",
@@ -18762,6 +19194,24 @@
           }
         ],
         "markDefs": []
+      },
+      {
+        "_type": "image",
+        "_key": "d11snoopypres24",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-dafe9ae0ab726a2c5acb6e24786c589c9dcfd1ec-1024x1280-jpg"
+        },
+        "alt": "Camp Snoopy — the beagle himself is on Apple TV",
+        "caption": "Camp Snoopy — the beagle himself is on Apple TV.",
+        "credit": "Photo: BjarteSorensen / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camp_Snoopy.jpg",
+        "license": "CC BY-SA 3.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1024,
+          "height": 1280
+        }
       },
       {
         "_key": "k0308",
@@ -18928,6 +19378,24 @@
         "markDefs": []
       },
       {
+        "_type": "image",
+        "_key": "d11thefamilyp25",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-c8cd4d6ac7b31f2c31125d6b48fc1241e440af4a-1280x853-jpg"
+        },
+        "alt": "Mark Wahlberg, who plays Dan Morgan",
+        "caption": "Mark Wahlberg, who plays Dan Morgan.",
+        "credit": "Photo: Eva Rinaldi / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mark_Wahlberg_(14213278426).jpg",
+        "license": "CC BY-SA 2.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 853
+        }
+      },
+      {
         "_key": "k0329",
         "_type": "block",
         "style": "normal",
@@ -18954,6 +19422,24 @@
           }
         ],
         "markDefs": []
+      },
+      {
+        "_type": "image",
+        "_key": "d11theboythem26",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-822be602eba4f2aad5d829aa0223a58c7791bcbb-1280x1700-jpg"
+        },
+        "alt": "The Return of the Prodigal, a sculpture by Charlie Mackesy, the book's author and illustrator",
+        "caption": "The Return of the Prodigal, a sculpture by Charlie Mackesy, the book's author and illustrator.",
+        "credit": "Photo: Andy Li / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Return_of_the_Prodigal_-_Charlie_Mackesy_2026-09-03.jpg",
+        "license": "CC0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 1700
+        }
       },
       {
         "_key": "k0335",
@@ -19184,6 +19670,24 @@
           }
         ],
         "markDefs": []
+      },
+      {
+        "_type": "image",
+        "_key": "d11thevelvete27",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-a5a010ca73f7995ed335dad1aadf81e74ce4eac5-1280x1614-jpg"
+        },
+        "alt": "William Nicholson's 1922 illustration for The Velveteen Rabbit",
+        "caption": "William Nicholson's 1922 illustration for The Velveteen Rabbit.",
+        "credit": "Illustration: William Nicholson (1922) / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Velveteen_Rabbit_Cover.jpg",
+        "license": "Public domain",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 1614
+        }
       },
       {
         "_key": "k0366",
@@ -19612,6 +20116,24 @@
         "markDefs": []
       },
       {
+        "_type": "image",
+        "_key": "d11arthurchri28",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-836c937e737540bc7f95f50be2cd9149f3b592bc-1280x960-jpg"
+        },
+        "alt": "The Wallace & Gromit models at Aardman, the studio behind Arthur Christmas",
+        "caption": "The Wallace & Gromit models at Aardman, the studio behind Arthur Christmas.",
+        "credit": "Photo: Humbledaisy / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gromit2024.jpg",
+        "license": "CC BY-SA 4.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 960
+        }
+      },
+      {
         "_key": "k0415",
         "_type": "block",
         "style": "normal",
@@ -19942,6 +20464,24 @@
           }
         ],
         "markDefs": []
+      },
+      {
+        "_type": "image",
+        "_key": "d11thebestchr29",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-c58c0a458c8f64090b3ef9c1abd8db7ea63b135e-1280x853-jpg"
+        },
+        "alt": "A Christmas pageant — the Herdmans would approve",
+        "caption": "A Christmas pageant — the Herdmans would approve.",
+        "credit": "Photo: Yu Chu Chin / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Adelaide_Christmas_Pageant_-_028.jpg",
+        "license": "CC BY-SA 4.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 853
+        }
       },
       {
         "_key": "k0447",
@@ -20308,6 +20848,24 @@
           }
         ],
         "markDefs": []
+      },
+      {
+        "_type": "image",
+        "_key": "d11paddington30",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-5dd2471e26a25278d315ab8941c96c3b94947fa0-1280x960-jpg"
+        },
+        "alt": "The Paddington Bear statue at Paddington Station, London",
+        "caption": "The Paddington Bear statue at Paddington Station, London.",
+        "credit": "Photo: Matt Brown / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paddington_statue_at_Paddington.jpg",
+        "license": "CC BY 2.0",
+        "imageType": "stock",
+        "dims": {
+          "width": 1280,
+          "height": 960
+        }
       },
       {
         "_key": "k0484",
