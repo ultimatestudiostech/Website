@@ -3,7 +3,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { buildMetadata } from "@/lib/seo";
 import { getSite, getSiteUrl } from "@/lib/cms/store";
 
-const UPDATED = "September 12, 2026";
+const UPDATED = "December 28, 2026";
 
 // ISR like the blog pages: without a revalidate window the platform serves
 // static HTML with a one-year s-maxage, so legal edits could go stale.
@@ -120,7 +120,7 @@ export default async function PrivacyPage() {
           .
         </li>
         <li>
-          <strong>Hosting / performance</strong> — our host (e.g. Vercel) may process technical logs
+          <strong>Hosting / performance</strong> — our host, Cloudflare, may process technical logs
           and first-party performance metrics needed to deliver the Site.
         </li>
         <li>

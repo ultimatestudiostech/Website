@@ -140,6 +140,7 @@ export function StudioFooter({ socials }: Props) {
               <Link href="/privacy">Privacy</Link>
               <Link href="/cookies">Cookies</Link>
               <Link href="/terms">Terms</Link>
+              <Link href="/dmca">DMCA</Link>
               <button
                 type="button"
                 className={styles.legalButton}

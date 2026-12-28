@@ -1,94 +1,94 @@
 {
-  "brandName": "Ultimate Cineverse",
-  "tagline": "Entertainment news, culture coverage, and the stories shaping film, music, and digital media.",
-  "seo": {
-    "defaultTitle": "Ultimate Cineverse",
-    "titleTemplate": "%s | Ultimate Cineverse",
-    "defaultDescription": "Film reviews, ending explainers, horror picks and streaming guides for Netflix, Prime Video and Hulu — from the Ultimate Cineverse newsroom.",
-    "ogImagePath": "/og-default.png",
-    "homeDescription": "Honest film reviews, ending explainers and streaming guides — the best horror, Netflix, Prime Video and Hulu picks, updated every month."
-  },
-  "contact": {
-    "phone": "",
-    "email": "hello@ultimatecineverse.com",
-    "addressLines": []
-  },
-  "socials": [
-    {
-      "id": "youtube",
-      "label": "YouTube",
-      "href": "https://www.youtube.com/channel/UCc3qOMA8TN5b3PPRlGAFA0Q"
-    }
-  ],
-  "about": {
-    "title": "About Ultimate Cineverse",
-    "paragraphs": [
-      "Ultimate Cineverse is an independent entertainment newsroom and production studio dedicated to film reviews, streaming guides, and cinematic culture.",
-      "We deliver high-impact journalism across cinema, streaming releases, television, and creator culture. Unlike legacy entertainment farms, our coverage is crafted by filmmakers, critics, and digital artists who prioritize visual craft, thoughtful commentary, and auteur storytelling.",
-      "Our film review desk provides comprehensive breakdowns of major theatrical releases and streaming debuts. Every review pairs critical analysis of directing, performances, and cinematography with actionable viewer takeaways, cast guides, and spoiler-free recommendations.",
-      "Alongside daily news coverage, Ultimate Cineverse operates dedicated studio production services, connecting entertainment coverage with creative media production, motion design, and audio post-production."
-    ]
-  },
-  "youtubeChannelId": "UCc3qOMA8TN5b3PPRlGAFA0Q",
-  "blogHub": {
-    "evergreen": {
-      "title": "Film Reviews & Streaming Guides",
-      "heading": "Film reviews & streaming guides",
-      "description": "Honest film reviews, ending explainers, horror picks and what to stream on Netflix, Prime Video and Hulu — fresh guides from Ultimate Cineverse.",
-      "about": [
-        "Film reviews",
-        "Horror films",
-        "Streaming guides",
-        "Movies explained"
-      ]
-    },
-    "seasonal": [
-      {
-        "season": "halloween",
-        "from": "10-01",
-        "until": "11-01",
-        "title": "Halloween Horror Movie Guides & Reviews",
-        "heading": "Halloween horror movie guides & reviews",
-        "description": "Best Halloween movies, horror streaming picks for Netflix, Prime Video and Hulu, plus spoiler-light reviews. Your spooky-season watchlist, updated.",
-        "about": [
-          "Halloween",
-          "Horror films",
-          "Halloween movies streaming",
-          "Film reviews"
-        ],
-        "ogImagePath": "/images/blog/halloween-after-dark.webp",
-        "ogImageWidth": 1440,
-        "ogImageHeight": 960,
-        "ogImageAlt": "A candlelit Halloween pumpkin outside a moonlit cinema"
-      },
-      {
-        "season": "thanksgiving",
-        "from": "11-01",
-        "until": "11-27",
-        "title": "Thanksgiving Movies, Family Films & What to Watch",
-        "heading": "Thanksgiving movies, family films & what to watch",
-        "description": "Best Thanksgiving movies and family films for Thursday, Nov 26, 2026 — cozy holiday picks, streaming guides for Netflix, Hulu and Prime Video, plus reviews.",
-        "about": [
-          "Thanksgiving movies",
-          "Family films",
-          "Streaming guides",
-          "Film reviews"
-        ]
-      },
-      {
-        "season": "christmas",
-        "from": "11-27",
-        "until": "01-01",
-        "title": "Christmas Movies, Holiday Classics & What to Stream",
-        "heading": "Christmas movies, holiday classics & what to stream",
-        "description": "Best Christmas movies and family classics for Friday, Dec 25, 2026 — cozy picks, Christmas horror and streaming guides for Netflix, Hulu and Prime Video.",
-        "about": [
-          "Christmas movies",
-          "Holiday classics",
-          "Streaming guides",
-          "Film reviews"
-        ]
-      }
-    ]
+ "brandName": "Ultimate Cineverse",
+ "tagline": "Film reviews, horror picks and honest streaming guides, checked against current catalogues.",
+ "seo": {
+  "defaultTitle": "Ultimate Cineverse",
+  "titleTemplate": "%s | Ultimate Cineverse",
+  "defaultDescription": "Film reviews, ending explainers, horror picks and streaming guides for Netflix, Prime Video and Hulu — from the Ultimate Cineverse newsroom.",
+  "ogImagePath": "/og-default.png",
+  "homeDescription": "Honest film reviews, ending explainers and streaming guides — the best horror, Netflix, Prime Video and Hulu picks, updated every month."
+ },
+ "contact": {
+  "phone": "",
+  "email": "hello@ultimatecineverse.com",
+  "addressLines": []
+ },
+ "socials": [
+  {
+   "id": "youtube",
+   "label": "YouTube",
+   "href": "https://www.youtube.com/channel/UCc3qOMA8TN5b3PPRlGAFA0Q"
   }
+ ],
+ "about": {
+  "title": "About Ultimate Cineverse",
+  "paragraphs": [
+   "Ultimate Cineverse is an independent film publication covering movie reviews, ending explainers, horror picks and streaming guides for Netflix, Prime Video, Hulu, HBO Max, Peacock, Paramount+, Apple TV and Shudder.",
+   "Our guides are written and edited by Maryam Afaq, our cinema critic and copywriter, and every streaming recommendation is checked against current US catalogue listings before publication. When a film leaves a service, we say so plainly and update the guide rather than leaving stale advice online.",
+   "We publish original reviews and ranked guides with clear reasoning: what we picked, why it earned its place, who it suits and where to watch it legally. Image credits are shown on every article, and corrections are made openly when availability changes.",
+   "Ultimate Cineverse is reader-first and independent. We do not sell placements in our rankings, and we do not link to pirated streams. Questions, corrections and takedown requests can be sent through our contact page."
+  ]
+ },
+ "youtubeChannelId": "UCc3qOMA8TN5b3PPRlGAFA0Q",
+ "blogHub": {
+  "evergreen": {
+   "title": "Film Reviews & Streaming Guides",
+   "heading": "Film reviews & streaming guides",
+   "description": "Honest film reviews, ending explainers, horror picks and what to stream on Netflix, Prime Video and Hulu — fresh guides from Ultimate Cineverse.",
+   "about": [
+    "Film reviews",
+    "Horror films",
+    "Streaming guides",
+    "Movies explained"
+   ]
+  },
+  "seasonal": [
+   {
+    "season": "halloween",
+    "from": "10-01",
+    "until": "11-01",
+    "title": "Halloween Horror Movie Guides & Reviews",
+    "heading": "Halloween horror movie guides & reviews",
+    "description": "Best Halloween movies, horror streaming picks for Netflix, Prime Video and Hulu, plus spoiler-light reviews. Your spooky-season watchlist, updated.",
+    "about": [
+     "Halloween",
+     "Horror films",
+     "Halloween movies streaming",
+     "Film reviews"
+    ],
+    "ogImagePath": "/images/blog/halloween-after-dark.webp",
+    "ogImageWidth": 1440,
+    "ogImageHeight": 960,
+    "ogImageAlt": "A candlelit Halloween pumpkin outside a moonlit cinema"
+   },
+   {
+    "season": "thanksgiving",
+    "from": "11-01",
+    "until": "11-27",
+    "title": "Thanksgiving Movies, Family Films & What to Watch",
+    "heading": "Thanksgiving movies, family films & what to watch",
+    "description": "Best Thanksgiving movies and family films for Thursday, Nov 26, 2026 — cozy holiday picks, streaming guides for Netflix, Hulu and Prime Video, plus reviews.",
+    "about": [
+     "Thanksgiving movies",
+     "Family films",
+     "Streaming guides",
+     "Film reviews"
+    ]
+   },
+   {
+    "season": "christmas",
+    "from": "11-27",
+    "until": "01-01",
+    "title": "Christmas Movies, Holiday Classics & What to Stream",
+    "heading": "Christmas movies, holiday classics & what to stream",
+    "description": "Best Christmas movies and family classics for Friday, Dec 25, 2026 — cozy picks, Christmas horror and streaming guides for Netflix, Hulu and Prime Video.",
+    "about": [
+     "Christmas movies",
+     "Holiday classics",
+     "Streaming guides",
+     "Film reviews"
+    ]
+   }
+  ]
+ }
 }
