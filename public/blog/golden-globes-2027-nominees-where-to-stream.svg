@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1030"/><stop offset="1" stop-color="#07040f"/></linearGradient>
+<radialGradient id="m" cx="0.32" cy="0.3" r="0.45"><stop offset="0" stop-color="#f2d492" stop-opacity="0.55"/><stop offset="1" stop-color="#f2d492" stop-opacity="0"/></radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset="0.5" stop-color="#d9a441"/><stop offset="1" stop-color="#a8741a"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#g)"/><rect width="1600" height="900" fill="url(#m)"/>
+<g fill="#fff" opacity="0.65"><circle cx="120" cy="100" r="4"/><circle cx="420" cy="70" r="3"/><circle cx="760" cy="120" r="4"/><circle cx="1120" cy="80" r="3"/><circle cx="1460" cy="140" r="4"/><circle cx="1320" cy="60" r="3"/></g>
+<!-- stage light beams -->
+<g fill="#f2d492" opacity="0.10"><polygon points="240,0 360,0 620,900 180,900"/><polygon points="1240,0 1360,0 1420,900 980,900"/></g>
+<!-- trophy -->
+<g>
+<path d="M330 210 h340 v70 c0 150 -70 250 -170 250 c-100 0 -170 -100 -170 -250 z" fill="url(#gold)"/>
+<path d="M330 250 c-90 -10 -140 50 -120 120 c16 58 76 92 140 88 l-8 -52 c-40 0 -72 -20 -80 -52 c-8 -36 24 -62 68 -56 z" fill="url(#gold)"/>
+<path d="M670 250 c90 -10 140 50 120 120 c-16 58 -76 92 -140 88 l8 -52 c40 0 72 -20 80 -52 c8 -36 -24 -62 -68 -56 z" fill="url(#gold)"/>
+<rect x="478" y="520" width="44" height="90" fill="url(#gold)"/>
+<rect x="400" y="610" width="200" height="34" rx="8" fill="url(#gold)"/>
+<rect x="360" y="644" width="280" height="52" rx="10" fill="#2a1c4d"/>
+<circle cx="500" cy="350" r="72" fill="#fff3cf" opacity="0.85"/>
+<path d="M500 292 l17 38 41 5 -30 28 8 41 -36 -21 -36 21 8 -41 -30 -28 41 -5 z" fill="#a8741a"/>
+</g>
+<!-- calendar -->
+<g>
+<rect x="900" y="240" width="470" height="430" rx="26" fill="#f6efdd"/>
+<rect x="900" y="240" width="470" height="92" rx="26" fill="#b33951"/>
+<rect x="900" y="300" width="470" height="32" fill="#b33951"/>
+<g fill="#2a1c4d"><rect x="985" y="205" width="26" height="80" rx="13"/><rect x="1255" y="205" width="26" height="80" rx="13"/></g>
+<g fill="#d8cdb2">
+<rect x="945" y="375" width="78" height="62" rx="10"/><rect x="1045" y="375" width="78" height="62" rx="10"/><rect x="1145" y="375" width="78" height="62" rx="10"/><rect x="1245" y="375" width="78" height="62" rx="10"/>
+<rect x="945" y="460" width="78" height="62" rx="10"/><rect x="1045" y="460" width="78" height="62" rx="10"/><rect x="1145" y="460" width="78" height="62" rx="10"/>
+<rect x="945" y="545" width="78" height="62" rx="10"/><rect x="1045" y="545" width="78" height="62" rx="10"/>
+</g>
+<rect x="1245" y="460" width="78" height="62" rx="10" fill="url(#gold)"/>
+<path d="M1262 491 l16 16 30 -34" fill="none" stroke="#2a1c4d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="0" y="800" width="1600" height="100" fill="#0d0820"/>
+<g fill="#f2d492" opacity="0.8"><circle cx="200" cy="850" r="7"/><circle cx="500" cy="850" r="7"/><circle cx="800" cy="850" r="7"/><circle cx="1100" cy="850" r="7"/><circle cx="1400" cy="850" r="7"/></g>
+</svg>
